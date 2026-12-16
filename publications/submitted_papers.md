@@ -4,7 +4,6 @@
 2. Lars Ackermann, Matteo Willeit, Gregor Knorr, Yuchen Sun, Uta Krebs\-Kanzow, Christian Rodehacke, and Gerrit Lohmann\. Timescale competition controls tipping behaviour under climate overshoot\. *Research Square*, February 2026\. [doi:10\.21203/rs\.3\.rs\-8941071/v1](https://doi.org/10.21203/rs.3.rs-8941071/v1)\.   
 3. Nils Bochow, Jonathan Krönke, Julius Garbe, and Nico Wunderling\. Informing low\-order models of climate tipping elements using outputs from higher\-complexity Earth system models\. *EGUsphere*, February 2026\. [doi:10\.5194/egusphere\-2026\-614](https://doi.org/10.5194/egusphere-2026-614)\.   
 4. Lena Nicola, Johanna Beckmann, Felicity S\. McCormack, and Ricarda Winkelmann\. Increased future ice loss due to nested ice\-climate feedbacks if Antarctic heatwaves intensify\. *EGUsphere*, October 2026\. [doi:10\.5194/egusphere\-2026\-6030](https://doi.org/10.5194/egusphere-2026-6030)\.   
-5. Christian Wirths, Kyung\-Sook Yun, Axel Timmermann, Hubertus Fischer, Thomas F\. Stocker, and Johannes C\. R\. Sutter\. Estimating the impact of ice sheet surface height and ice divide variability on ice core based climate reconstructions\. *EGUsphere*, July 2026\. [doi:10\.5194/egusphere\-2026\-4275](https://doi.org/10.5194/egusphere-2026-4275)\.   
 
 ### 2021
 

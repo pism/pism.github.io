@@ -1,3 +1,7 @@
+### 2027
+
+1. Yingkui Li and Ping Fu\. Glacier Lineation and Ice Margin Analysis Toolkit \(GLIMAT\): a QGIS plugin for glacier and ice sheet model validation using geomorphological data\. *Computers &amp; Geosciences*, 219:106331, February 2027\. [doi:10\.1016/j\.cageo\.2026\.106331](https://doi.org/10.1016/j.cageo.2026.106331)\.   
+
 ### 2026
 
 1. Julien A\. Bodart, Vjeran Višnjević, Steven Franke, Veit Helm, Olaf Eisen, Antoine Hermant, Alexandra M\. Zuhr, Daniel Steinhage, and Johannes C\. R\. Sutter\. Radar isochrones as constraints on paleo–ice\-sheet model simulations in two off\-divide regions of East Antarctica\. *The Cryosphere*, 20\(2\):1379–1404, February 2026\. [doi:10\.5194/tc\-20\-1379\-2026](https://doi.org/10.5194/tc-20-1379-2026)\.   
